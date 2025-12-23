@@ -49,26 +49,60 @@ To enable high-level dashboard filtering, a new categorical column titled **`Fue
 ---
 
 ## 📊 Dashboard Visualizations
-The final Power BI dashboard allows users to filter by **State**, **Year**, and **Fuel Category**.
 
-<img width="1443" height="810" alt="Screenshot 2025-12-19 221753" src="https://github.com/user-attachments/assets/b5f4ce5c-bbb4-4160-8dfb-314c130c9dce" />
+### 🔍 National & State Overview
+- Filter by **State**, **Year**, and **Fuel Category**
+- Compare total generation vs installed capacity
+- Identify top-performing states in clean vs fossil energy
 
+<img width="1443" height="810" alt="Screenshot 2025-12-19 221753" src="https://github.com/user-attachments/assets/aa6240da-2bc7-498e-a00d-2363133ddfea" />
 
+---
 
-### 1. National Overview
-**Insights:** Trends in total electricity generation vs. installed capacity across India.
+### ⚡ Clean vs Fossil Fuel Breakdown
 
-### 2. State-wise Analysis
-**Insights:** A geographical breakdown identifying which states are leading in "Clean Fuel" adoption versus those reliant on "Fossil Fuel".
+#### 🔋 Clean Energy
+- **Capacity:** 2.04M MW  
+- **Generation:** 4.58M GWh  
+- **Top State (Gen):** Karnataka  
+- **Top State (Cap):** Tamil Nadu  
+- **Fuel Share:** Hydro (38.56%), Solar (26.4%), Wind (20.5%), Nuclear (9.87%), Bioenergy (~4.67%)  
+- **Efficiency (CF %):** Nuclear (75), Hydro (36), Wind (19), Solar (17), Bioenergy (16)
+
+<img width="1442" height="812" alt="Screenshot 2025-12-19 221907" src="https://github.com/user-attachments/assets/6c5d445d-c220-4c99-89c8-63aecfe5ca79" />
+
+---
+
+#### 🔌 Fossil Energy
+- **Capacity:** 2.84M MW  
+- **Generation:** 14.01M GWh  
+- **Top State (Gen):** Chhattisgarh  
+- **Top State (Cap):** Maharashtra  
+- **Fuel Share:** Coal (95.47%), Gas (4.48%), Other Fossil (~0.05%)  
+- **Efficiency (CF %):** Coal (61), Gas (17), Other Fossil (4)
+
+<img width="1445" height="815" alt="Screenshot 2025-12-19 221838" src="https://github.com/user-attachments/assets/3f5e3542-95f9-43d5-9eb8-23fcbf3ad297" />
+
+---
+
+#### 📈 Yearly Generation Trends
+
+| Year | Clean Energy (GWh) | Fossil Energy (GWh) |
+|------|---------------------|----------------------|
+| 2020 | 685.59K             | 19.5K                |
+| 2021 | 715.59K             | 22.7K                |
+| 2022 | 809.52K             | 24.7K                |
+| 2023 | 820.14K             | —                    |
+| 2024 | 884.35K             | 25.9K                |
 
 ---
 
 ## 🛠️ Tools & Technologies
-* **Microsoft Power BI:** For data visualization and interactive reporting.
-* **Microsoft Excel:** For structural pruning, feature engineering, and initial inspection.
-* **Python (Pandas/Colab):** For statistical validation and null value imputation.
+- **Power BI:** Interactive dashboard creation  
+- **Excel:** Data cleaning and feature engineering  
+- **Python (Pandas):** Validation and preprocessing
 
 ---
 
 ## 🔄 Conclusion
-This project successfully transforms raw energy data into actionable insights. By categorizing fuel sources into **Clean** vs. **Fossil**, the dashboard provides a clear picture of India's progress toward sustainable energy goals.
+This dashboard transforms raw energy data into actionable insights. By contrasting clean and fossil fuel performance, it offers a clear lens into India's energy evolution and supports data-driven decision-making.
